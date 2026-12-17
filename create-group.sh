@@ -1,0 +1,1 @@
+az group create --name rg-executionworkflow-dev-uks-001 --location uksouth --tags Environment=dev
